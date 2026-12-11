@@ -1,0 +1,11 @@
+.build/
+build/
+dist/
+*.zip
+*.zip.sig
+SHA256SUMS
+.DS_Store
+.swiftpm/
+*.pem
+!Tests/SnipCoreTests/Fixtures/*.zip
+!Tests/SnipCoreTests/Fixtures/*.zip.sig

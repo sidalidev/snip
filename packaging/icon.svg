@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#8E4F8F"/>
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+    <!-- crop frame -->
+    <path d="M370 250 V654 H774" stroke-width="64"/>
+    <path d="M250 370 H654 V774" stroke-width="64"/>
+  </g>
+  <!-- film-strip notches on the inner frame -->
+  <g fill="#8E4F8F">
+    <rect x="440" y="338" width="44" height="64" rx="12"/>
+    <rect x="540" y="338" width="44" height="64" rx="12"/>
+    <rect x="440" y="622" width="44" height="64" rx="12"/>
+    <rect x="540" y="622" width="44" height="64" rx="12"/>
+  </g>
+</svg>
