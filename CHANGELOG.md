@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+**Improved**
+- No blue focus ring on the Open button when the window opens.
+
 ## 0.1.0
 
 ### New

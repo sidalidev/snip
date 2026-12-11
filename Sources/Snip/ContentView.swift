@@ -37,6 +37,7 @@ struct ContentView: View {
             ToolbarItemGroup {
                 Button { model.showOpenPanel() } label: { Label("Open", systemImage: "folder") }
                     .help("Open a video (⌘O)")
+                    .focusable(false)
                 Button { model.beginTrim() } label: { Label("Trim", systemImage: "timeline.selection") }
                     .help("Show the trim handles (⌘T)")
                     .disabled(!model.canTrim)
