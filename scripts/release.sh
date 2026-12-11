@@ -60,6 +60,6 @@ fi
 
 NOTES="$(awk -v v="## $VERSION" '$0==v{on=1;next} /^## /{if(on)exit} on' CHANGELOG.md)"
 git tag -a "v$VERSION" -m "Snip $VERSION"
-git push origin "v$VERSION"
+git push origin main "v$VERSION"
 gh release create "v$VERSION" "$ZIP" "$ZIP.sig" "$DIST/SHA256SUMS" --title "Snip $VERSION" --notes "$NOTES"
 echo "Published Snip $VERSION."
